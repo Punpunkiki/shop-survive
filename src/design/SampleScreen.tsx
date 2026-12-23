@@ -7,7 +7,7 @@ import { useText } from '../lib/i18n';
 export function SampleScreen({ logo }: { logo: LogoId }) {
   const { t, shop, round1 } = useText();
   const items = ['h1', 'h2', 'h3'].map(shop);
-  const tabs = round1.categories.map((c, i) => ({ label: c.tab, done: i === 1 }));
+  const tabs = round1.categories.slice(0, 3).map((c, i) => ({ label: c.tab, done: i === 1 }));
   const [open, setOpen] = useState(0);
   return (
     <div className="phone">

@@ -6,16 +6,17 @@ import { CustomerImage, Icon } from '../lib/assets';
 import { burstAt } from '../lib/fx';
 import { useText } from '../lib/i18n';
 import { play } from '../lib/sound';
-import { judge, type CardId } from '../game/round2';
+import { judge, type CardId, type Stage } from '../game/round2';
 
 const LOOK_MS = 1300;
 const NEXT_MS = 1100;
 
 /** ลูกค้าเข้าร้านทีละคน จบแล้วเฉลยในหน้าเดียวกัน */
-export function Round2Result({ cards, nextLabel, onNext, onRetry }: { cards: CardId[]; nextLabel: string; onNext: () => void; onRetry: () => void }) {
+export function Round2Result({ stage, cards, nextLabel, onNext, onRetry }: { stage: Stage; cards: CardId[]; nextLabel: string; onNext: () => void; onRetry: () => void }) {
   const text = useText();
   const { t } = text;
-  const [verdicts] = useState(() => judge(cards));
+  const item = text.goods(stage.product);
+  const [verdicts] = useState(() => judge(cards, stage.customers));
   // เลขคู่ = คนที่ step/2 กำลังดูร้าน, เลขคี่ = คนนั้นตัดสินใจแล้ว
   const [step, setStep] = useState(0);
   const end = verdicts.length * 2;
@@ -38,7 +39,7 @@ export function Round2Result({ cards, nextLabel, onNext, onRetry }: { cards: Car
   return (
     <main className="screen summary r2">
       <header><h1 ref={title} tabIndex={-1}>{done ? text.round2.titles[fooled] : t('coming')}</h1><MuteButton /></header>
-      <FakeShopCard cards={cards} />
+      <FakeShopCard product={stage.product} cards={cards} />
       <ul className="customers" ref={list} aria-live="polite">
         {verdicts.map(({ customer, fell, hook }, i) => {
           const c = text.customer(customer.id);
@@ -50,7 +51,7 @@ export function Round2Result({ cards, nextLabel, onNext, onRetry }: { cards: Car
               <div>
                 <p className="customer-head"><strong>{c.name}{text.lang === 'en' ? ', ' : ' '}{c.type}</strong>
                   {decided && <span className="customer-tag"><Icon name={fell ? 'cross' : 'shield'} size={16} />{fell ? t('fell') : t('escaped')}</span>}</p>
-                {decided ? <p className="customer-say">{text.lang === 'ja' ? '「' : '“'}{fell ? c.fell[hook!] : c.escaped}{text.lang === 'ja' ? '」' : '”'}</p> : <p className="hint">{looking ? t('looking') : t('waiting')}</p>}
+                {decided ? <p className="customer-say">{text.lang === 'ja' ? '「' : '“'}{fell ? c.fell[hook!]!.replace('{was}', String(item.price)).replace('{now}', String(item.shockPrice)) : c.escaped}{text.lang === 'ja' ? '」' : '”'}</p> : <p className="hint">{looking ? t('looking') : t('waiting')}</p>}
                 {done && fell && <p className="customer-spot"><strong>{t('because', { card: text.card(hook!).name })}</strong></p>}
               </div>
             </li>

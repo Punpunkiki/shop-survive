@@ -7,8 +7,10 @@
 @keyframes drop { from { transform: rotate(-24deg) translateY(-60px); opacity: 0; } }
 .start-line { font-size: 19px; margin-top: 18px; text-wrap: balance; }
 .start-list { font: 700 18px/1.4 var(--display); }
-.start-list ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 12px 0; }
-.start-list li { display: grid; gap: 6px; text-align: center; font-size: 16px; }
+.start-list ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px 8px; margin: 12px 0; }
+.start-draw { color: var(--lime); }
+.start-draw b { display: grid; place-items: center; aspect-ratio: 1; border: 2px dashed var(--lime); border-radius: 12px; font-size: 34px; }
+.start-list li { display: grid; gap: 4px; align-content: start; text-align: center; font-size: 13px; line-height: 1.3; }
 .start-list img { width: 100%; border-radius: 12px; }
 .start-money { color: var(--lime); }
 .start-go p { text-align: center; font-size: 13px; color: var(--muted); margin-top: 12px; }
@@ -27,7 +29,7 @@
 .game-list { display: grid; gap: 12px; padding-top: 14px; }
 .game-list h1 { font-size: 22px; }
 .game-list > * { animation: slide-in .3s ease-out backwards; }
-.game-list > :nth-child(2) { animation-delay: .05s; } .game-list > :nth-child(3) { animation-delay: .1s; } .game-list > :nth-child(4) { animation-delay: .15s; }
+.game-list > :nth-child(2) { animation-delay: .05s; } .game-list > :nth-child(3) { animation-delay: .1s; } .game-list > :nth-child(4) { animation-delay: .15s; } .game-list > :nth-child(5) { animation-delay: .2s; }
 .game-list > .pcard.is-gone { animation: glitch-out .5s steps(5); }
 @keyframes slide-in { from { opacity: 0; transform: translateX(28px); } }
 .hint { font-size: 13px; color: var(--muted); }
@@ -91,3 +93,32 @@
 .summary .friends .hint { text-align: left; }
 .dare-title { font-size: 34px; color: var(--lime); }
 .start-list + .start-go { margin-top: 0; }
+
+/* ลูกค้าวันนี้ */
+.today h2 { font-size: 17px; margin-bottom: 8px; }
+.today ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.today li { display: grid; justify-items: center; gap: 4px; padding: 8px 4px; border-radius: 12px; background: var(--card); text-align: center; font-size: 13px; line-height: 1.35; }
+.today img { width: 52px; height: 52px; border-radius: 50%; }
+.today strong { display: block; font-size: 15px; }
+.today.is-compact li { grid-template-columns: 28px minmax(0, 1fr); align-items: center; justify-items: start; gap: 6px; padding: 4px 6px 4px 4px; text-align: left; font-size: 12px; line-height: 1.25; }
+.today li span { min-width: 0; }
+:lang(ja) .today li span { word-break: normal; overflow-wrap: anywhere; }
+.today.is-compact img { width: 28px; height: 28px; }
+
+/* คู่มือการเล่น */
+.guide { display: flex; flex-direction: column; gap: 10px; padding-top: 8px; }
+.guide-bar { display: flex; align-items: center; justify-content: space-between; margin: 0 -8px -4px; }
+.guide h1 { font-size: 28px; line-height: 1.2; color: var(--lime); }
+.guide > ol { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.guide > ol > li { display: grid; gap: 6px; padding: 10px 14px; border-radius: 14px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.guide h2 { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 19px; }
+.guide h2 span { display: inline-flex; align-items: center; gap: 4px; flex: none; font-size: 15px; color: var(--lime); }
+.guide p { font-size: 15px; line-height: 1.5; }
+.guide-tools { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.guide-tools li { display: grid; justify-items: center; gap: 2px; padding: 8px 2px; border-radius: 10px; background: var(--raised); font-size: 13px; }
+.guide-tools .icon { color: var(--lime); }
+.guide dl { margin: 6px 0; }
+.guide dl div { display: flex; justify-content: space-between; font-size: 15px; line-height: 1.7; }
+.guide dd { font: 700 17px/1.5 var(--display); }
+.guide-coupon { display: flex; align-items: center; gap: 6px; color: var(--lime); }
+.guide-go { position: sticky; bottom: 0; margin-top: auto; padding: 6px 0 14px; background: var(--bg); }

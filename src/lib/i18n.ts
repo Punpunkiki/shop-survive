@@ -42,6 +42,7 @@ function build(lang: Lang) {
     t: (key: TextKey, vars: Record<string, string | number> = {}) => ui[key].replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k])),
     shop: (id: string) => shops.find((s) => s.id === id)!,
     card: (id: CardId) => cards.find((c) => c.id === id)!,
+    goods: (id: string) => round2.products.find((p) => p.id === id)!,
     customer: (id: string) => customers.find((c) => c.id === id)!,
   };
 }

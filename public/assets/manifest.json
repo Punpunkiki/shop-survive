@@ -115,17 +115,30 @@
     "soundoff": {
       "src": "icons/soundoff.svg",
       "tint": true
+    },
+    "back": {
+      "src": "icons/back.svg",
+      "tint": true
     }
   },
   "products": {
     "headphones": "products/headphones.svg",
     "sunscreen": "products/sunscreen.svg",
-    "case": "products/case.svg"
+    "case": "products/case.svg",
+    "powerbank": "products/powerbank.svg",
+    "slides": "products/slides.svg",
+    "tumbler": "products/tumbler.svg",
+    "tote": "products/tote.svg"
   },
   "customers": {
     "rush": "customers/rush.svg",
     "bargain": "customers/bargain.svg",
-    "reviews": "customers/reviews.svg"
+    "reviews": "customers/reviews.svg",
+    "official": "customers/official.svg",
+    "fomo": "customers/fomo.svg",
+    "polite": "customers/polite.svg",
+    "careful": "customers/careful.svg",
+    "crowd": "customers/crowd.svg"
   },
   "_helpSounds": "null = เสียงที่เกมสร้างเอง ใส่ชื่อไฟล์ เช่น sounds/scam.mp3 เพื่อใช้เสียงของคุณ",
   "sounds": {
