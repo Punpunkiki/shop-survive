@@ -23,18 +23,19 @@ export function ChallengeIntro({ onStart }: { onStart: () => void }) {
   );
 }
 
-function stallView(text: Text, stall: Stall, cards: Challenge['cards']): { item: Product; check: (tool: ToolId) => { tone: string; text: string } } {
+function stallView(text: Text, stall: Stall, { cards, product }: Challenge): { item: Product; check: (tool: ToolId) => { tone: string; text: string } } {
   const c = text.challenge;
-  const base = { product: c.product, name: c.item, shop: c.names[stall.name] };
+  const goods = text.goods(product);
+  const base = { product, name: goods.item, shop: c.names[stall.name] };
   if (stall.real) {
     const r = c.real.find((x) => x.id === stall.real)!;
-    return { item: { ...base, price: r.price, was: r.was, rating: r.rating, sold: r.sold, badge: r.badge, rush: r.rush }, check: (tool) => r.checks[tool] };
+    return { item: { ...base, price: Math.round((goods.price * r.rate) / 10) * 10, was: r.sale ? goods.price : undefined, rating: r.rating, sold: r.sold, badge: r.badge, rush: r.rush }, check: (tool) => r.checks[tool] };
   }
   const f = c.fake;
   const has = (id: Challenge['cards'][number]) => cards.includes(id);
   return {
     item: {
-      ...base, price: has('price') ? f.price.shock : f.price.full, was: has('price') ? f.price.full : undefined,
+      ...base, price: has('price') ? goods.shockPrice : goods.price, was: has('price') ? goods.price : undefined,
       rating: has('reviews') ? f.farmRating : f.rating, sold: has('reviews') ? f.farmSold : f.sold, badge: has('badge'), rush: has('countdown') ? f.rush : undefined,
     },
     check: (tool) => f.checks[fakeCheck(cards, tool)],
@@ -77,7 +78,7 @@ export function ChallengePlay({ challenge, onDone }: { challenge: Challenge; onD
       <div className="game-list" ref={list}>
         <div><h1>{t('cHead')}</h1><p className="hint" aria-live="polite">{t('cProgress', { n: bought })}</p><p className="hint">{t('checkHint', { n: CHALLENGE.checkCost })}</p></div>
         {stalls.map((stall, i) => {
-          const view = stallView(text, stall, challenge.cards);
+          const view = stallView(text, stall, challenge);
           const used = s.checks[i] ?? [];
           return (
             <ProductCard key={i} item={view.item} state={s.status[i] ?? (s.open === i ? 'open' : 'idle')} used={used}

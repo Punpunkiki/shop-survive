@@ -14,11 +14,11 @@ export function StartScreen({ onStart, badLink }: { onStart: () => void; badLink
       </div>
       <div className="start-list">
         <p>{t('goal', { n: round1.seconds })}</p>
-        <ul>{round1.categories.map((c) => <li key={c.id}><ProductImage id={c.id} />{c.tab}</li>)}</ul>
+        <ul>{round1.categories.map((c) => <li key={c.id}><ProductImage id={c.id} />{c.tab}</li>)}<li className="start-draw"><b aria-hidden="true">?</b>{t('draw')}</li></ul>
         <p className="start-money">{t('gameMoney', { n: round1.money.toLocaleString('en-US') })}</p>
       </div>
       <div className="start-go">
-        <Button block onClick={onStart}>{t('start')}</Button>
+        <Button block onClick={onStart}>{t('play')}</Button>
         <p>{t('fiction')}</p>
       </div>
     </main>

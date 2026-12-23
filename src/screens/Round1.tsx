@@ -8,7 +8,7 @@ import { boughtIn, CONFIG, initRound1, nextStep, round1Reducer, type Round1State
 import { Round1Modal } from './Round1Modal';
 
 export function Round1({ onDone }: { onDone: (s: Round1State) => void }) {
-  const [s, dispatch] = useReducer(round1Reducer, null, initRound1);
+  const [s, dispatch] = useReducer(round1Reducer, null, () => initRound1());
   const text = useText();
   const { t } = text;
   const step = nextStep(s);
@@ -65,7 +65,7 @@ export function Round1({ onDone }: { onDone: (s: Round1State) => void }) {
           <MuteButton />
         </div>
         <div className="game-tabs" role="group" aria-label={t('toBuy')}>
-          {text.round1.categories.map((c) => {
+          {s.cats.map((id) => text.round1.categories.find((c) => c.id === id)!).map((c) => {
             const done = !!boughtIn(s, c.id);
             const now = c.id === s.cat;
             return (

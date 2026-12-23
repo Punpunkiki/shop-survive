@@ -123,7 +123,7 @@ export function DesignPage() {
 
       <Section id="scam" title="การ์ดกลโกง" note="ลองกดเลือกได้ ใช้ได้ไม่เกิน 5 แต้ม">
         <div className="narrow">
-          <Spec code="F1" name="หน้าร้านลวง เปลี่ยนตามการ์ดที่เลือก"><FakeShopCard cards={picked as CardId[]} /></Spec>
+          <Spec code="F1" name="หน้าร้านลวง เปลี่ยนตามการ์ดที่เลือก"><FakeShopCard product="headphones" cards={picked as CardId[]} /></Spec>
           <p className="points" aria-live="polite"><span>แต้มเหลือ {left} จาก {cardsData.budget}</span><span className="pips" aria-hidden="true">{Array.from({ length: cardsData.budget }, (_, i) => <span key={i} className={`pip ${i < left ? '' : 'is-spent'}`} />)}</span></p>
           {cards.map((c, i) => {
             const on = picked.includes(c.id);

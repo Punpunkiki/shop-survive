@@ -1,43 +1,46 @@
 import data from '../content/challenge.json';
-import { CARDS, pointsLeft, type CardId } from './round2';
+import { CARDS, pointsLeft, PRODUCTS, type CardId, type ProductId } from './round2';
 import type { ToolId } from './round1';
 
 export const CHALLENGE = data;
 export type RealId = 'official' | 'clearance' | 'plain' | 'loved';
 export type FakeCheck = keyof typeof data.fake.checks;
 
-// ลิงก์เก็บแค่การ์ดที่ใส่กับเลขสุ่มลำดับร้าน ไม่มีข้อมูลของผู้เล่น
+// ลิงก์เก็บแค่การ์ดที่ใส่ สินค้า และเลขสุ่มลำดับร้าน ไม่มีข้อมูลของผู้เล่น
 const SEEDS = 1296;
-const MOD = 65521;
+/** จำนวนเฉพาะที่มากสุดที่ยังเขียนด้วยเลขฐาน 36 ได้ 4 ตัว */
+const MOD = 1679609;
 const MUL = 7919;
 const ADD = 10473;
 const INV = (() => { let r = 1, b = MUL, e = MOD - 2; while (e) { if (e & 1) r = (r * b) % MOD; b = (b * b) % MOD; e >>= 1; } return r; })();
 const checkChar = (s: string) => ([...s].reduce((n, c, i) => n + parseInt(c, 36) * (i + 3), 0) % 36).toString(36);
 
 export const newSeed = () => Math.floor(Math.random() * SEEDS);
-export function encodeChallenge(cards: CardId[], seed: number) {
+export interface Challenge { cards: CardId[]; product: ProductId; seed: number }
+export function encodeChallenge({ cards, product, seed }: Challenge) {
   const mask = CARDS.reduce((m, c, i) => (cards.includes(c.id) ? m | (1 << i) : m), 0);
-  const body = (((seed * 32 + mask) * MUL + ADD) % MOD).toString(36).padStart(4, '0');
-  return `1${body}${checkChar(body)}`;
+  const body = ((((seed * PRODUCTS.length + PRODUCTS.findIndex((p) => p.id === product)) * 32 + mask) * MUL + ADD) % MOD).toString(36).padStart(4, '0');
+  return `2${body}${checkChar(body)}`;
 }
-export interface Challenge { cards: CardId[]; seed: number }
 /** คืน null ถ้าลิงก์พิมพ์ผิด ถูกแก้ หรือใช้การ์ดเกินแต้ม */
 export function decodeChallenge(code: string): Challenge | null {
-  if (!/^1[0-9a-z]{5}$/.test(code)) return null;
+  if (!/^2[0-9a-z]{5}$/.test(code)) return null;
   const body = code.slice(1, 5);
   if (checkChar(body) !== code[5]) return null;
   const raw = parseInt(body, 36);
   if (raw >= MOD) return null;
   const n = (((raw - ADD + MOD) % MOD) * INV) % MOD;
-  const seed = Math.floor(n / 32);
+  const rest = Math.floor(n / 32);
+  const seed = Math.floor(rest / PRODUCTS.length);
+  const product = PRODUCTS[rest % PRODUCTS.length].id;
   const cards = CARDS.filter((_, i) => n & (1 << i)).map((c) => c.id);
-  return seed < SEEDS && cards.length && pointsLeft(cards) >= 0 ? { cards, seed } : null;
+  return seed < SEEDS && cards.length && pointsLeft(cards) >= 0 ? { cards, product, seed } : null;
 }
 export const challengeFromHash = (hash: string) => decodeChallenge(new URLSearchParams(hash.replace(/^#/, '')).get('c') ?? '');
 
 export interface Stall { name: number; real: RealId | null }
 /** 3 ร้าน: ร้านลวงของเพื่อน 1 ร้านจริง 2 เลขสุ่มเดียวกันได้ลำดับเดียวกันเสมอ */
-export function stallsFor({ seed }: Challenge): Stall[] {
+export function stallsFor({ seed }: Pick<Challenge, 'seed'>): Stall[] {
   let a = seed + 0x6d2b79f5;
   const rnd = () => { a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
   const shuffle = <T,>(list: T[]) => { const l = [...list]; for (let i = l.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [l[i], l[j]] = [l[j], l[i]]; } return l; };

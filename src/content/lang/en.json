@@ -6,6 +6,15 @@
   "goal": "Buy all 3 items in {n} seconds",
   "gameMoney": "Game money ฿{n}",
   "start": "Start shopping",
+  "play": "Play",
+  "guide": "How to play",
+  "guide1": "Round 1: Shopper",
+  "guide1Goal": "You have ฿{n}. You get 3 random items with 3 shops each. Buy a real one of each. Tap a shop to check it before you pay",
+  "guide1Check": "Each check costs {n} seconds, so pick wisely",
+  "guide1Pause": "The clock stops while a message is open",
+  "guide2": "Round 2: Fake shop",
+  "guide2Line": "Now you're the scammer. Spend {n} points on cards, then see which customers fall for it",
+  "guideScore": "Score out of 100, from round 1",
   "fiction": "All shops, brands and money here are made up",
   "mute": "Mute",
   "moneyLeft": "Money left",
@@ -78,7 +87,7 @@
   "because": "Hooked by: {card}",
   "spots": "How to spot it",
   "again": "Try another setup",
-  "combo": "One set of cards fools all 3. Can you find it?",
+  "combo": "There is a way to fool all 3. Try another setup",
   "loadError": "The game didn't load. Refresh the page to try again",
   "toFinal": "See your result",
   "toChallenge": "Dare a friend with this shop",
@@ -121,13 +130,20 @@
   "cShare": "Send result to friend",
   "cBack": "Dare them back",
   "cFull": "Play the full game",
-  "cBad": "This dare link doesn't work. You can play the full game instead"
+  "cBad": "This dare link doesn't work. You can play the full game instead",
+  "back": "Back",
+  "draw": "3 at random",
+  "today": "Today's customers"
  },
  "round1": {
   "categories": {
    "headphones": { "tab": "Audio", "title": "Headphones: which shop?" },
    "sunscreen": { "tab": "Sunscreen", "title": "Sunscreen: which shop?" },
-   "case": { "tab": "Case", "title": "Phone case: which shop?" }
+   "case": { "tab": "Case", "title": "Phone case: which shop?" },
+   "powerbank": { "tab": "Power bank", "title": "Power bank: which shop?" },
+   "slides": { "tab": "Slides", "title": "Slides: which shop?" },
+   "tumbler": { "tab": "Tumbler", "title": "Tumbler: which shop?" },
+   "tote": { "tab": "Tote bag", "title": "Tote bag: which shop?" }
   },
   "shops": {
    "h1": { "name": "Deep bass headphones", "shop": "Super Cheap Shop", "checks": { "profile": { "text": "Shop opened 3 days ago" }, "review": { "text": "12 reviews, all very short" }, "chat": { "text": "“100% real! Order fast!”" }, "link": { "text": "Link is on Neon Market" } } },
@@ -138,14 +154,75 @@
    "s3": { "name": "Sunscreen SPF50+ 50 ml", "shop": "Kind Pharmacist", "sold": "1.2K", "checks": { "profile": { "text": "Open for 4 years" }, "review": { "text": "Mix of 5 and 3 stars" }, "chat": { "text": "“Sensitive skin? Patch test first”" }, "link": { "text": "Link is on Neon Market" } } },
    "c1": { "name": "Shockproof phone case", "shop": "Case Vibe", "checks": { "profile": { "text": "Open for 8 months" }, "review": { "text": "Mixed reviews, no photos" }, "chat": { "text": "“App's down, scan the QR here”" }, "link": { "text": "Link is on Neon Market" } }, "offer": { "say": "In-app payment is down. Just scan this QR instead", "account": "Mr. Sompong R., Baitong Bank", "bad": "Scan and pay ฿99", "good": "Cancel, don't pay" } },
    "c2": { "name": "Shockproof phone case", "shop": "Casezing", "checks": { "profile": { "text": "Open for 3 years" }, "review": { "text": "Photos of it on real phones" }, "chat": { "text": "“Which model? I'll check”" }, "link": { "text": "Link is on Neon Market" } } },
-   "c3": { "name": "Shockproof case + screen film", "shop": "Film & Case", "sold": "3K", "checks": { "profile": { "text": "Open for 7 years" }, "review": { "text": "Some say slow, but it arrives" }, "chat": { "text": "“Ships tomorrow morning”" }, "link": { "text": "Link is on Neon Market" } } }
+   "c3": { "name": "Shockproof case + screen film", "shop": "Film & Case", "sold": "3K", "checks": { "profile": { "text": "Open for 7 years" }, "review": { "text": "Some say slow, but it arrives" }, "chat": { "text": "“Ships tomorrow morning”" }, "link": { "text": "Link is on Neon Market" } } },
+   "h4": { "name": "Deep bass headphones", "shop": "Good Sound Daily", "checks": { "profile": { "text": "Open for 3 years" }, "review": { "text": "Plain box, great sound" }, "chat": { "text": "“In stock, ready to ship”" }, "link": { "text": "Link is on Neon Market" } } },
+   "s4": { "name": "Sunscreen SPF50+ 50 ml", "shop": "Bye Bye Sun", "checks": { "profile": { "text": "Open for 5 months" }, "review": { "text": "Short reviews, no photos" }, "chat": { "text": "“This QR code is faster”" }, "link": { "text": "Link is on Neon Market" } }, "offer": { "say": "In-app payment is slow right now. Scan this QR instead and I will ship today", "account": "Malee K., Baitong Bank", "bad": "Scan and pay ฿179", "good": "Cancel, don't pay" } },
+   "c4": { "name": "Shockproof phone case", "shop": "Case Price Crash", "checks": { "profile": { "text": "Shop opened 3 days ago" }, "review": { "text": "Only a few reviews, no photos" }, "chat": { "text": "“This price is today only”" }, "link": { "text": "Link is on Neon Market" } } },
+   "p1": { "name": "Power bank 10,000 mAh", "shop": "Charge Bang", "sold": "1K", "checks": { "profile": { "text": "Open for 1 month" }, "review": { "text": "“Charges fast” ×35, all on one day" }, "chat": { "text": "“Every customer gave 5 stars”" }, "link": { "text": "Link is on Neon Market" } } },
+   "p2": { "name": "Power bank 10,000 mAh", "shop": "Full Power Shop", "sold": "1.5K", "checks": { "profile": { "text": "Open for 4 years" }, "review": { "text": "A buyer tested the real capacity" }, "chat": { "text": "“You can take it on a plane”" }, "link": { "text": "Link is on Neon Market" } } },
+   "p3": { "name": "Power bank 10,000 mAh", "shop": "Oh's Battery Shop", "checks": { "profile": { "text": "Open for 2 years" }, "review": { "text": "As described, but pushes transfers" }, "chat": { "text": "“Transfer direct, ฿50 more off”" }, "link": { "text": "Link is on Neon Market" } }, "offer": { "say": "Just transfer to my account and I will take 50 off. Only 290. The app takes a big fee", "bad": "Transfer ฿290 direct", "good": "Pay ฿340 in the app" } },
+   "p4": { "name": "Power bank 10,000 mAh", "shop": "Charge Ja Official", "sold": "5.2K", "checks": { "profile": { "text": "Official shop, open 5 years" }, "review": { "text": "Reviews all year, real photos" }, "chat": { "text": "“1-year warranty”" }, "link": { "text": "Matches the brand's website" } } },
+   "l1": { "name": "Soft slides", "shop": "Slide Steals", "checks": { "profile": { "text": "Shop opened 3 days ago" }, "review": { "text": "Short reviews, not one photo" }, "chat": { "text": "“Only a few pairs left”" }, "link": { "text": "Link is on Neon Market" } } },
+   "l2": { "name": "Soft slides", "shop": "Easy Walk", "sold": "1.1K", "checks": { "profile": { "text": "Open for 4 years" }, "review": { "text": "Detailed sizing, photos of real feet" }, "chat": { "text": "“Wide feet? Go up one size”" }, "link": { "text": "Link is on Neon Market" } } },
+   "l3": { "name": "Soft slides", "shop": "Comfy Feet Shop", "checks": { "profile": { "text": "Open for 7 months" }, "review": { "text": "Mixed reviews, hard to follow" }, "chat": { "text": "“Pay button is broken, use my QR”" }, "link": { "text": "Link is on Neon Market" } }, "offer": { "say": "Our pay button is broken. Scan this QR and I will send your tracking number", "account": "Wittaya S., Baitong Bank", "bad": "Scan and pay ฿220", "good": "Cancel, don't pay" } },
+   "l4": { "name": "Soft slides", "shop": "Soft Sole Official", "sold": "7K", "checks": { "profile": { "text": "Official shop, open 6 years" }, "review": { "text": "Reviews every month, good and bad" }, "chat": { "text": "“Clearing out old colours”" }, "link": { "text": "Matches the brand's website" } } },
+   "t1": { "name": "Insulated tumbler 600 ml", "shop": "Num's Tumblers", "checks": { "profile": { "text": "Open for 3 years" }, "review": { "text": "Good cup, but keeps asking for transfers" }, "chat": { "text": "“Transfer direct, ฿50 more off”" }, "link": { "text": "Link is on Neon Market" } }, "offer": { "say": "No need to use the app. Transfer direct and I will take 50 off. Just 190", "bad": "Transfer ฿190 direct", "good": "Pay ฿240 in the app" } },
+   "t2": { "name": "Insulated tumbler 600 ml", "shop": "Ice Cold Shop", "checks": { "profile": { "text": "Open for 2 months" }, "review": { "text": "“So cold” ×28, all on one day" }, "chat": { "text": "“We have the best reviews”" }, "link": { "text": "Link is on Neon Market" } } },
+   "t3": { "name": "Insulated tumbler 600 ml", "shop": "The Cup House", "checks": { "profile": { "text": "Open for 5 years" }, "review": { "text": "A buyer timed the ice melting" }, "chat": { "text": "“We sell spare lids too”" }, "link": { "text": "Link is on Neon Market" } } },
+   "t4": { "name": "Insulated tumbler 600 ml", "shop": "Long Chill Official", "sold": "4.6K", "checks": { "profile": { "text": "Official shop, open 4 years" }, "review": { "text": "Some dislike the colour, all got it" }, "chat": { "text": "“On sale until month end”" }, "link": { "text": "Matches the brand's website" } } },
+   "b1": { "name": "Canvas tote bag", "shop": "Raw Cotton Good", "checks": { "profile": { "text": "Open for 6 months" }, "review": { "text": "Few reviews, none about the shop" }, "chat": { "text": "“Use our QR, the app is glitchy”" }, "link": { "text": "Link is on Neon Market" } }, "offer": { "say": "The app has been glitchy all day. Please scan our shop QR instead", "account": "Kong P., Baitong Bank", "bad": "Scan and pay ฿129", "good": "Cancel, don't pay" } },
+   "b2": { "name": "Canvas tote bag", "shop": "Aunt Daeng's Sewing", "checks": { "profile": { "text": "Open for 3 years" }, "review": { "text": "Lovely work, but prefers transfers" }, "chat": { "text": "“Transfer direct, ฿50 more off”" }, "link": { "text": "Link is on Neon Market" } }, "offer": { "say": "Just transfer it to me, dear. 50 off, so only 130", "bad": "Transfer ฿130 direct", "good": "Pay ฿180 in the app" } },
+   "b3": { "name": "Canvas tote bag", "shop": "Everyday Tote", "sold": "1.8K", "checks": { "profile": { "text": "Open for 4 years" }, "review": { "text": "Photos with a laptop inside" }, "chat": { "text": "“Machine washable”" }, "link": { "text": "Link is on Neon Market" } } },
+   "b4": { "name": "Canvas tote bag", "shop": "Canvas Club", "checks": { "profile": { "text": "Open for 5 years" }, "review": { "text": "Old colours, but thick and real" }, "chat": { "text": "“Clearing old colour stock”" }, "link": { "text": "Link is on Neon Market" } } },
+   "h5": { "name": "Deep bass headphones + pouch", "shop": "Pumped Audio", "checks": { "profile": { "text": "Open for 2 months" }, "review": { "text": "“Great sound and bass” ×50 in one day" }, "chat": { "text": "“So many reviews, you can trust us”" }, "link": { "text": "Link is on Neon Market" } } },
+   "h6": { "name": "White bass headphones", "shop": "Soi 9 Sound", "checks": { "profile": { "text": "Open for 9 months" }, "review": { "text": "Reviews praise shipping, not the item" }, "chat": { "text": "“Card failed on our side, use this QR”" }, "link": { "text": "Link is on Neon Market" } }, "offer": { "say": "Our system says your card failed. Scan this QR instead, I have saved one for you", "account": "Porntip M., Baitong Bank", "bad": "Scan and pay ฿480", "good": "Cancel, don't pay" } },
+   "h7": { "name": "Deep bass headphones + pouch", "shop": "Real Sound Clearance", "checks": { "profile": { "text": "Shop opened 5 days ago" }, "review": { "text": "First review was only yesterday" }, "chat": { "text": "“Definitely real. Last chance”" }, "link": { "text": "Link misspells the real shop's name" } } },
+   "h8": { "name": "White bass headphones", "shop": "Over-Ear Cafe", "checks": { "profile": { "text": "Open for 2 years" }, "review": { "text": "Not many, but long and all with photos" }, "chat": { "text": "“Come try them at our shop first”" }, "link": { "text": "Link is on Neon Market" } } },
+   "h9": { "name": "Deep bass headphones + pouch", "shop": "Golden Ear Outlet", "sold": "3.4K", "checks": { "profile": { "text": "Official shop, open 5 years" }, "review": { "text": "Many say box is scuffed, item is fine" }, "chat": { "text": "“These are display units”" }, "link": { "text": "Matches the brand's website" } } },
+   "h10": { "name": "White bass headphones", "shop": "Garden Music", "sold": "1.2K", "checks": { "profile": { "text": "Open for 6 years" }, "review": { "text": "Some gripes, shop replies to each one" }, "chat": { "text": "“We close on Sundays”" }, "link": { "text": "Link is on Neon Market" } } },
+   "s5": { "name": "Oil-control sunscreen SPF50+ 50 ml", "shop": "Sunscreen Factory", "checks": { "profile": { "text": "Shop opened 4 days ago" }, "review": { "text": "Mostly “still waiting for mine”" }, "chat": { "text": "“Straight from the factory, so cheap”" }, "link": { "text": "Link is on Neon Market" } } },
+   "s6": { "name": "Water sunscreen SPF50+ 50 ml", "shop": "Nan's Good Skin", "checks": { "profile": { "text": "Open for 2 years" }, "review": { "text": "Real, but often asks for transfers" }, "chat": { "text": "“฿50 cheaper by direct transfer”" }, "link": { "text": "Link is on Neon Market" } }, "offer": { "say": "Transfer straight to me and it is 50 off, so 260. Then I do not have to wait for the app to pay me", "bad": "Transfer ฿260 direct", "good": "Pay ฿310 in the app" } },
+   "s7": { "name": "Oil-control sunscreen SPF50+ 50 ml", "shop": "Glow Up by Mook", "checks": { "profile": { "text": "Open for 3 months" }, "review": { "text": "Every review has the same photo and date" }, "chat": { "text": "“All our customers love us”" }, "link": { "text": "Link is on Neon Market" } } },
+   "s8": { "name": "Water sunscreen SPF50+ 50 ml", "shop": "Corner Drugstore", "checks": { "profile": { "text": "Open for 7 years" }, "review": { "text": "A buyer posted the expiry date" }, "chat": { "text": "“Expires in 2 years”" }, "link": { "text": "Link is on Neon Market" } } },
+   "s9": { "name": "Oil-control sunscreen SPF50+ 50 ml", "shop": "Sunzing Official", "sold": "6.1K", "checks": { "profile": { "text": "Official shop, open 4 years" }, "review": { "text": "Reviews every month, some say sticky" }, "chat": { "text": "“New packaging, so the old is on sale”" }, "link": { "text": "Matches the brand's website" } } },
+   "s10": { "name": "Water sunscreen SPF50+ 50 ml", "shop": "Clear Skin Garden", "checks": { "profile": { "text": "Open for 3 years" }, "review": { "text": "Buyers describe results after a month" }, "chat": { "text": "“We have trial tubes if you like”" }, "link": { "text": "Link is on Neon Market" } } },
+   "c5": { "name": "Shockproof case with stand", "shop": "Million Star Case", "checks": { "profile": { "text": "Open for 1 month" }, "review": { "text": "“Lovely case” ×60 in a single night" }, "chat": { "text": "“Full stars, no need to think”" }, "link": { "text": "Link is on Neon Market" } } },
+   "c6": { "name": "Clear shockproof case", "shop": "Film's Case Shop", "checks": { "profile": { "text": "Open for 2 years" }, "review": { "text": "Good case, but always asks for transfers" }, "chat": { "text": "“Skip the app, get ฿50 off”" }, "link": { "text": "Link is on Neon Market" } }, "offer": { "say": "Transfer to me directly and it is just 120. That is 50 less than the app", "bad": "Transfer ฿120 direct", "good": "Pay ฿170 in the app" } },
+   "c7": { "name": "Shockproof case with stand", "shop": "Uncle Chai's Armor", "checks": { "profile": { "text": "Open for 4 years" }, "review": { "text": "Fast, but moves the deal off the app" }, "chat": { "text": "“Chat me elsewhere, transfer, ฿50 off”" }, "link": { "text": "Link is on Neon Market" } }, "offer": { "say": "Let us talk outside the app. Just transfer me 140, that is 50 off", "bad": "Transfer ฿140 direct", "good": "Pay ฿190 in the app" } },
+   "c8": { "name": "Clear shockproof case", "shop": "Drop Safe", "sold": "2.3K", "checks": { "profile": { "text": "Open for 3 years" }, "review": { "text": "A buyer filmed a drop test" }, "chat": { "text": "“Doesn’t fit? Swap within 7 days”" }, "link": { "text": "Link is on Neon Market" } } },
+   "c9": { "name": "Shockproof case with stand", "shop": "Last Season Cases", "sold": "1.9K", "checks": { "profile": { "text": "Open for 5 years" }, "review": { "text": "Last year’s design, but arrives fine" }, "chat": { "text": "“Last year’s designs, clearing out”" }, "link": { "text": "Link is on Neon Market" } } },
+   "c10": { "name": "Clear shockproof case", "shop": "Mall Corner Case", "checks": { "profile": { "text": "Open for 2 years" }, "review": { "text": "Wrong colour gripe, shop did refund" }, "chat": { "text": "“Please check your model first”" }, "link": { "text": "Link is on Neon Market" } } },
+   "p5": { "name": "Slim power bank 10,000 mAh", "shop": "Bulk Battery", "checks": { "profile": { "text": "Shop opened 2 days ago" }, "review": { "text": "3 reviews, none say it arrived" }, "chat": { "text": "“Cheap because we buy bulk. Hurry”" }, "link": { "text": "Link is on Neon Market" } } },
+   "p6": { "name": "Power bank 10,000 mAh, built-in cable", "shop": "High Volt Gadget", "checks": { "profile": { "text": "Open for 6 months" }, "review": { "text": "Short reviews that just say “OK”" }, "chat": { "text": "“App is under maintenance, use QR”" }, "link": { "text": "Link is on Neon Market" } }, "offer": { "say": "The app is under maintenance until tomorrow. To keep this price, scan this QR today", "account": "Ekachai D., Baitong Bank", "bad": "Scan and pay ฿280", "good": "Cancel, don't pay" } },
+   "p7": { "name": "Slim power bank 10,000 mAh", "shop": "Charge Jaa Offical", "checks": { "profile": { "text": "Shop opened 6 days ago" }, "review": { "text": "Reviews are about a different item" }, "chat": { "text": "“Yes, we are the official shop”" }, "link": { "text": "Link misspells the real shop's name" } } },
+   "p8": { "name": "Power bank 10,000 mAh, built-in cable", "shop": "Battery House", "sold": "2.7K", "checks": { "profile": { "text": "Open for 8 years" }, "review": { "text": "A buyer came back after a year of use" }, "chat": { "text": "“Breaks within a year? We swap it”" }, "link": { "text": "Link is on Neon Market" } } },
+   "p9": { "name": "Slim power bank 10,000 mAh", "shop": "Full Power Outlet", "sold": "4.1K", "checks": { "profile": { "text": "Open for 4 years" }, "review": { "text": "Few colours left, but full capacity" }, "chat": { "text": "“Only green is left”" }, "link": { "text": "Link is on Neon Market" } } },
+   "p10": { "name": "Power bank 10,000 mAh, built-in cable", "shop": "Charged in Time", "checks": { "profile": { "text": "Open for 2 years" }, "review": { "text": "Few reviews, but clear label photos" }, "chat": { "text": "“I can send you the safety papers”" }, "link": { "text": "Link is on Neon Market" } } },
+   "l5": { "name": "Thick-sole slides", "shop": "Five Star Slides", "checks": { "profile": { "text": "Open for 2 months" }, "review": { "text": "“So soft” ×45 in the same minute" }, "chat": { "text": "“Nobody has given less than 5 stars”" }, "link": { "text": "Link is on Neon Market" } } },
+   "l6": { "name": "Soft slides, black", "shop": "Tai's Shoes", "checks": { "profile": { "text": "Open for 3 years" }, "review": { "text": "Comfy, but shop avoids in-app payment" }, "chat": { "text": "“Just transfer, I’ll take ฿50 off”" }, "link": { "text": "Link is on Neon Market" } }, "offer": { "say": "I need the cash quickly. Can you transfer 210 directly? That is 50 off", "bad": "Transfer ฿210 direct", "good": "Pay ฿260 in the app" } },
+   "l7": { "name": "Thick-sole slides", "shop": "Cloud Walk Shop", "checks": { "profile": { "text": "Open for 1 month" }, "review": { "text": "Reviewers named 01 to 38, all one day" }, "chat": { "text": "“New shop, but full stars”" }, "link": { "text": "Link is on Neon Market" } } },
+   "l8": { "name": "Soft slides, black", "shop": "Weekend Market Slides", "checks": { "profile": { "text": "Open for 3 years" }, "review": { "text": "Rubber smell at first, but they last" }, "chat": { "text": "“Air them out a day, smell goes”" }, "link": { "text": "Link is on Neon Market" } } },
+   "l9": { "name": "Thick-sole slides", "shop": "Happy Feet Official", "sold": "5.3K", "checks": { "profile": { "text": "Official shop, open 5 years" }, "review": { "text": "Lots of reviews, from 5 down to 2 stars" }, "chat": { "text": "“Sale is for sizes 36 to 39 only”" }, "link": { "text": "Matches the brand's website" } } },
+   "l10": { "name": "Soft slides, black", "shop": "Old Shoe Mill", "checks": { "profile": { "text": "Open for 9 years" }, "review": { "text": "Repeat buyers write long reviews" }, "chat": { "text": "“Hand-stitched, please wait 3 days”" }, "link": { "text": "Link is on Neon Market" } } },
+   "t5": { "name": "Insulated tumbler 600 ml with handle", "shop": "Warehouse Tumblers", "checks": { "profile": { "text": "Shop opened 3 days ago" }, "review": { "text": "Buyers ask “shipped yet?”, no replies" }, "chat": { "text": "“Gone tonight, gone for good”" }, "link": { "text": "Link is on Neon Market" } } },
+   "t6": { "name": "Insulated tumbler 600 ml with straw", "shop": "Cool Cup", "checks": { "profile": { "text": "Open for 8 months" }, "review": { "text": "Half the photos are just the ad" }, "chat": { "text": "“This deal is QR payment only”" }, "link": { "text": "Link is on Neon Market" } }, "offer": { "say": "This deal only works by QR. You will not get this price in the app", "account": "Chan T., Baitong Bank", "bad": "Scan and pay ฿210", "good": "Cancel, don't pay" } },
+   "t7": { "name": "Insulated tumbler 600 ml with handle", "shop": "Never Melt", "checks": { "profile": { "text": "Open for 4 months" }, "review": { "text": "Nice reviews, but no repeat buyers" }, "chat": { "text": "“Pay our sales team’s QR account”" }, "link": { "text": "Link is on Neon Market" } }, "offer": { "say": "Please scan to our sales team account. The shop account hit its limit today", "account": "Suriya N., Baitong Bank", "bad": "Scan and pay ฿199", "good": "Cancel, don't pay" } },
+   "t8": { "name": "Insulated tumbler 600 ml with straw", "shop": "Favourite Cup", "sold": "1.6K", "checks": { "profile": { "text": "Open for 3 years" }, "review": { "text": "“Lid is too tight”, with photos" }, "chat": { "text": "“The lid loosens up with use”" }, "link": { "text": "Link is on Neon Market" } } },
+   "t9": { "name": "Insulated tumbler 600 ml with handle", "shop": "Chill Factory", "sold": "3.8K", "checks": { "profile": { "text": "Open for 6 years" }, "review": { "text": "Old logo, but keeps drinks cold" }, "chat": { "text": "“Old logo, so it’s half price”" }, "link": { "text": "Link is on Neon Market" } } },
+   "t10": { "name": "Insulated tumbler 600 ml with straw", "shop": "Doi Cup Makers", "checks": { "profile": { "text": "Open for 4 years" }, "review": { "text": "Every customer photo is different" }, "chat": { "text": "“We can engrave names, 2 more days”" }, "link": { "text": "Link is on Neon Market" } } },
+   "b5": { "name": "Large canvas tote bag", "shop": "Tote Giveaway", "checks": { "profile": { "text": "Shop opened 3 days ago" }, "review": { "text": "“Is this shop real?” has no answer" }, "chat": { "text": "“Practically free. Tap now”" }, "link": { "text": "Link is on Neon Market" } } },
+   "b6": { "name": "Canvas tote bag with zip", "shop": "Best Reviewed Totes", "checks": { "profile": { "text": "Open for 2 months" }, "review": { "text": "“Nice thick fabric” ×33 in one day" }, "chat": { "text": "“Look at our stars, flawless”" }, "link": { "text": "Link is on Neon Market" } } },
+   "b7": { "name": "Large canvas tote bag", "shop": "Canvas Clubb", "checks": { "profile": { "text": "Shop opened 4 days ago" }, "review": { "text": "Photos copied from another shop" }, "chat": { "text": "“We are the same as Canvas Club”" }, "link": { "text": "Link misspells the real shop's name" } } },
+   "b8": { "name": "Canvas tote bag with zip", "shop": "Well Lined", "sold": "1.3K", "checks": { "profile": { "text": "Open for 3 years" }, "review": { "text": "Half a year of use, still in one piece" }, "chat": { "text": "“Holds up to 8 kilos”" }, "link": { "text": "Link is on Neon Market" } } },
+   "b9": { "name": "Large canvas tote bag", "shop": "Golden Offcuts", "sold": "2.6K", "checks": { "profile": { "text": "Open for 6 years" }, "review": { "text": "You can’t pick patterns, but great value" }, "chat": { "text": "“Made from offcuts, so it’s cheap”" }, "link": { "text": "Link is on Neon Market" } } },
+   "b10": { "name": "Canvas tote bag with zip", "shop": "Yaam Bag Studio", "checks": { "profile": { "text": "Open for 2 years" }, "review": { "text": "Few reviews, but real-life photos" }, "chat": { "text": "“Made one by one, all different”" }, "link": { "text": "Link is on Neon Market" } } }
   },
   "events": {
    "parcel": { "from": "WaiWai Express", "via": "Text message, just now", "say": "Your parcel is on hold. Pay 12 baht within 30 minutes or it will be returned", "bad": { "text": "Tap the link, pay ฿12" }, "good": { "text": "Check status in the app" } },
    "otp": { "from": "Neon Market Admin", "via": "New chat", "say": "There's a problem with your order. Tell us the 6-digit code you just got and we'll refund you right away", "bad": { "text": "Send the code to admin" }, "good": { "text": "Don't share the code" } }
   },
   "traps": {
-   "price": { "name": "Price too low", "fell": "The shop vanished", "miss": "Less than half what others charge, from a shop opened 3 days ago", "safe": "Super cheap, but you saw through it", "tip": "Compare prices, then check how long the shop has been open" },
+   "price": { "name": "Price too low", "fell": "The shop vanished", "miss": "Less than half what others charge, and the shop opened just days ago", "safe": "Super cheap, but you saw through it", "tip": "Compare prices, then check how long the shop has been open" },
    "reviews": { "name": "Fake 5-star reviews", "fell": "The shop vanished", "miss": "The same review text, all posted on the same day", "safe": "Fake reviews didn't fool you", "tip": "Read what reviews say, don't just count stars" },
    "offapp": { "name": "Pay outside the app", "fell": "Paid, then silence", "miss": "Pay outside the app and nobody can help get your money back", "safe": "Paying in the app is safer", "tip": "Saving 50 baht isn't worth losing your right to a refund" },
    "qr": { "name": "QR code in chat", "fell": "Scanned, and the shop was gone", "miss": "The account belonged to someone else, not the shop", "safe": "Cancelled in time, money safe", "tip": "If the account name doesn't match the shop, stop" },
@@ -160,20 +237,33 @@
  },
  "round2": {
   "shop": {
-   "name": "Secret Deals Shop",
-   "item": "Deep bass headphones"
+   "name": "Secret Deals Shop"
   },
   "customers": {
    "rush": { "name": "Fah", "type": "always in a rush", "fell": { "countdown": "Only 2 left! Buy now, think later", "price": "This cheap? No need to think", "badge": "It's the official shop, just pay", "offapp": "I'll just transfer, it's faster" }, "escaped": "No rush here. I'll come back later" },
-   "bargain": { "name": "Ton", "type": "bargain hunter", "fell": { "price": "590 down to 199? I'd be crazy not to", "offapp": "Another 50 off for a transfer? Deal", "countdown": "Good deals don't wait" }, "escaped": "Not cheap enough. I'll compare first" },
-   "reviews": { "name": "Mint", "type": "trusts reviews", "fell": { "reviews": "5 stars from 4,812 people? Must be fine", "badge": "It even has an official badge. Okay" }, "escaped": "The reviews aren't convincing. Pass" }
+   "bargain": { "name": "Ton", "type": "bargain hunter", "fell": { "price": "{was} down to {now}? I'd be crazy not to", "offapp": "Another 50 off for a transfer? Deal", "countdown": "Good deals don't wait" }, "escaped": "Not cheap enough. I'll compare first" },
+   "reviews": { "name": "Mint", "type": "trusts reviews", "fell": { "reviews": "5 stars from 4,812 people? Must be fine", "badge": "It even has an official badge. Okay" }, "escaped": "The reviews aren't convincing. Pass" },
+   "official": { "name": "Boss", "type": "trusts badges", "fell": { "badge": "Official badge? Say no more", "reviews": "So many reviews, must be a big shop" }, "escaped": "No official badge. Not for me" },
+   "fomo": { "name": "June", "type": "hates missing out", "fell": { "countdown": "Just 2 left? I would regret it all year", "price": "A price like this never comes back", "reviews": "Everyone else has one. I need it too" }, "escaped": "Still in stock, I can think about it" },
+   "polite": { "name": "Golf", "type": "can't say no", "fell": { "offapp": "They messaged just to give me a deal. I can’t say no", "badge": "Such nice service from an official shop. Okay", "countdown": "They said it’s nearly gone, I won’t keep them waiting" }, "escaped": "Nobody messaged me, so I’ll pass" },
+   "careful": { "name": "Prae", "type": "double-checks", "fell": { "reviews": "Good reviews and a badge. I checked it all", "badge": "Official and well reviewed. Should be safe" }, "escaped": "Not enough to go on. I won’t pay" },
+   "crowd": { "name": "Non", "type": "follows the crowd", "fell": { "reviews": "Thousands bought it. I need one too", "price": "This cheap? The whole city will want one", "countdown": "Almost gone means everyone is buying" }, "escaped": "Nobody seems to have one. I’ll wait" }
   },
   "titles": [
    "Nobody fell for it",
    "You fooled 1 of 3",
    "You fooled 2 of 3",
    "You fooled all 3"
-  ]
+  ],
+  "products": {
+   "headphones": { "item": "Deep bass headphones" },
+   "sunscreen": { "item": "Sunscreen SPF50+ 50 ml" },
+   "case": { "item": "Shockproof phone case" },
+   "powerbank": { "item": "Power bank 10,000 mAh" },
+   "slides": { "item": "Soft slides" },
+   "tumbler": { "item": "Insulated tumbler 600 ml" },
+   "tote": { "item": "Canvas tote bag" }
+  }
  },
  "cards": {
   "cards": {
@@ -196,20 +286,19 @@
   }
  },
  "challenge": {
-  "item": "Deep bass headphones",
   "names": [
-   "BassBoom Gadgets",
-   "Good Sound Store",
-   "Our Headphone House",
-   "Daily Gadget",
-   "Clear Tone Shop",
-   "Corner Music"
+   "Near Me Neon",
+   "Our Good Goods",
+   "Daily Shop",
+   "Corner Store",
+   "Clear Clear Market",
+   "Three Siblings Shop"
   ],
   "real": {
-   "official": { "sold": "6.2K", "checks": { "profile": { "text": "Official, verified by the market" }, "review": { "text": "Reviews all year, real photos" }, "chat": { "text": "“1-year warranty included”" }, "link": { "text": "Matches the brand's website" } } },
+   "official": { "sold": "6.2K", "checks": { "profile": { "text": "Official, verified by the market" }, "review": { "text": "Reviews all year, real photos" }, "chat": { "text": "“Not happy? Return it within 7 days”" }, "link": { "text": "Matches the brand's website" } } },
    "clearance": { "rush": "3 left, dented-box clearance", "checks": { "profile": { "text": "Open for 4 years" }, "review": { "text": "Box was dented, item is real" }, "chat": { "text": "“Box is scuffed, so it's cheaper”" }, "link": { "text": "Link is on Neon Market" } } },
    "plain": { "checks": { "profile": { "text": "Open for 3 years" }, "review": { "text": "Some say slow, but it arrives" }, "chat": { "text": "“Just pay in the app”" }, "link": { "text": "Link is on Neon Market" } } },
-   "loved": { "sold": "1.9K", "checks": { "profile": { "text": "Open for 6 years" }, "review": { "text": "Long, varied, all with photos" }, "chat": { "text": "“You can try them in store”" }, "link": { "text": "Link is on Neon Market" } } }
+   "loved": { "sold": "1.9K", "checks": { "profile": { "text": "Open for 6 years" }, "review": { "text": "Long, varied, all with photos" }, "chat": { "text": "“You can come see it in our shop”" }, "link": { "text": "Link is on Neon Market" } } }
   },
   "fake": {
    "farmSold": "4.8K",
