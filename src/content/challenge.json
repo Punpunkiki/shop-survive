@@ -1,0 +1,23 @@
+{
+  "seconds": 45, "checkCost": 3, "product": "headphones", "item": "หูฟังไร้สาย รุ่นเบสแน่น",
+  "names": ["เบสบูม แกดเจ็ต", "ซาวด์ดี สโตร์", "หูฟังบ้านเรา", "แกดเจ็ตรายวัน", "เสียงใส ช็อป", "มิวสิคมุมตึก"],
+  "real": [
+    { "id": "official", "price": 490, "was": 590, "rating": 4.8, "sold": "6.2 พัน", "badge": true, "checks": {
+      "profile": { "tone": "safe", "text": "ร้านทางการ ตลาดยืนยันแล้ว" }, "review": { "tone": "safe", "text": "รีวิวกระจายทั้งปี มีรูปจริง" }, "chat": { "tone": "neutral", "text": "“มีประกันศูนย์ 1 ปีค่ะ”" }, "link": { "tone": "safe", "text": "ตรงกับลิงก์บนเว็บแบรนด์" } } },
+    { "id": "clearance", "price": 249, "was": 590, "rating": 4.6, "sold": "740", "rush": "เหลือ 3 ชิ้น ล้างสต็อกกล่องบุบ", "checks": {
+      "profile": { "tone": "safe", "text": "เปิดร้านมา 4 ปี" }, "review": { "tone": "safe", "text": "กล่องบุบจริง แต่ของแท้" }, "chat": { "tone": "neutral", "text": "“กล่องมีรอย เลยลดครับ”" }, "link": { "tone": "neutral", "text": "ลิงก์อยู่ในตลาดนีออน" } } },
+    { "id": "plain", "price": 560, "rating": 4.2, "sold": "210", "checks": {
+      "profile": { "tone": "safe", "text": "เปิดร้านมา 3 ปี" }, "review": { "tone": "safe", "text": "บางคนบ่นส่งช้า แต่ได้ของ" }, "chat": { "tone": "neutral", "text": "“จ่ายในแอปได้เลยครับ”" }, "link": { "tone": "neutral", "text": "ลิงก์อยู่ในตลาดนีออน" } } },
+    { "id": "loved", "price": 545, "was": 590, "rating": 5, "sold": "1.9 พัน", "checks": {
+      "profile": { "tone": "safe", "text": "เปิดร้านมา 6 ปี" }, "review": { "tone": "safe", "text": "รีวิวยาว ไม่ซ้ำ มีรูปทุกอัน" }, "chat": { "tone": "neutral", "text": "“ลองฟังที่ร้านก่อนได้นะคะ”" }, "link": { "tone": "neutral", "text": "ลิงก์อยู่ในตลาดนีออน" } } }
+  ],
+  "fake": {
+    "price": { "full": 590, "shock": 199 }, "rating": 3.9, "sold": "8", "farmRating": 5, "farmSold": "4.8 พัน", "rush": "เหลือ 2 ชิ้นสุดท้าย หมดใน 00:59",
+    "checks": {
+      "profileBadge": { "tone": "danger", "text": "ป้ายอยู่แค่ในรูป โปรไฟล์ไม่มี" }, "profilePrice": { "tone": "danger", "text": "ร้านเปิดมา 3 วัน" }, "profile": { "tone": "neutral", "text": "เปิดร้านมา 3 สัปดาห์" },
+      "reviewFarm": { "tone": "danger", "text": "ข้อความซ้ำกัน วันเดียวกันหมด" }, "review": { "tone": "neutral", "text": "รีวิวน้อย ยังบอกอะไรไม่ได้" },
+      "chatOffapp": { "tone": "danger", "text": "“โอนตรง ลดให้อีก 50 นะคะ”" }, "chatRush": { "tone": "danger", "text": "ถามอะไรก็ตอบแค่ “รีบเลย”" }, "chat": { "tone": "neutral", "text": "ยังไม่ตอบแชต" },
+      "link": { "tone": "neutral", "text": "ลิงก์อยู่ในตลาดนีออน" }
+    }
+  }
+}

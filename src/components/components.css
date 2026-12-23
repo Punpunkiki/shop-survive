@@ -1,0 +1,179 @@
+.icon { flex: none; display: inline-block; }
+.icon-tint { background: currentColor; -webkit-mask: var(--src) center / contain no-repeat; mask: var(--src) center / contain no-repeat; }
+
+/* ปุ่ม */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 8px 20px; border: 0; border-radius: var(--r); font: 700 18px/1.3 var(--display); text-decoration: none; text-align: center; transition: transform .1s, box-shadow .1s, background-color .15s; }
+.btn-primary { background: var(--lime); color: var(--on-lime); box-shadow: 0 4px 0 #7f9f00; }
+.btn-primary:active, .btn-primary.is-pressed { transform: translateY(3px); box-shadow: 0 1px 0 #7f9f00; }
+.btn-secondary { background: transparent; color: var(--lime); box-shadow: inset 0 0 0 2px var(--lime); }
+.btn-secondary:active { background: rgb(204 255 0 / .14); }
+.btn-choice { width: 100%; justify-content: flex-start; text-align: left; background: var(--raised); color: var(--text); box-shadow: inset 0 0 0 1.5px var(--control); font: 600 16px/1.45 var(--body); }
+.btn-choice:active { background: #1d4a2c; }
+.btn:disabled { background: #1a2a20; color: #8ba394; box-shadow: none; cursor: not-allowed; }
+.btn-block { width: 100%; }
+
+/* ป้ายราคา */
+.tag { display: inline-flex; align-items: center; min-height: 34px; padding: 2px 12px 2px 24px; background: var(--lime); color: var(--on-lime); font: 700 20px/1.3 var(--display); font-variant-numeric: tabular-nums; border-radius: 0 6px 6px 0; clip-path: polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%); position: relative; white-space: nowrap; }
+.tag::before { content: ''; position: absolute; left: 11px; top: calc(50% - 3px); width: 6px; height: 6px; border-radius: 50%; background: var(--bg); }
+
+/* การ์ดสินค้า */
+.pcard { position: relative; background: var(--card); border-radius: 14px; box-shadow: inset 0 0 0 1px var(--line); padding: 10px; }
+.pcard-main { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 12px; width: 100%; padding: 0; border: 0; background: none; text-align: left; }
+.pcard-main img { width: 88px; height: 88px; border-radius: 8px; }
+.pcard-name { display: block; font-weight: 600; font-size: 15px; line-height: 1.45; }
+.pcard-shop { display: block; font-size: 13px; color: var(--muted); line-height: 1.5; }
+.pcard-price { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+.pcard-price s { color: var(--muted); font-size: 14px; }
+.pcard.is-open { box-shadow: var(--glow); }
+.pcard-extra { margin-top: 12px; display: grid; gap: 10px; }
+.finds { display: flex; flex-wrap: wrap; gap: 6px; }
+.find { display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px 3px 7px; border-radius: 6px; font-size: 13px; font-weight: 600; }
+.find-safe { background: #1d3b0c; color: #dcff66; }
+.find-danger { background: #4a151b; color: #ffb3ba; }
+.pcard.is-bought .pcard-main img, .pcard.is-gone .pcard-main img { opacity: .35; }
+.pcard-status { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 14px; }
+.is-bought .pcard-status { color: var(--lime); }
+.pcard.is-gone { background: var(--danger-card); box-shadow: inset 0 0 0 1.5px var(--danger); }
+.is-gone .pcard-status { color: #ff9aa4; }
+.is-gone .pcard-name { text-decoration: line-through; }
+.is-gone .tag { background: #5b3a3e; color: var(--text); }
+
+/* เครื่องมือตรวจ */
+.tools { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.tool { display: grid; justify-items: center; gap: 2px; min-height: 58px; padding: 7px 2px 5px; border: 0; border-radius: 10px; background: var(--raised); box-shadow: inset 0 0 0 1.5px var(--control); font-size: 13px; line-height: 1.4; font-weight: 600; }
+.tool.is-used { background: transparent; box-shadow: inset 0 0 0 1px var(--line); color: var(--muted); }
+
+/* การ์ดกลโกง */
+.scard { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; align-items: center; gap: 12px; width: 100%; padding: 12px; border: 0; border-radius: 14px; text-align: left; background: var(--card); box-shadow: inset 0 0 0 1.5px var(--control); transition: transform .15s; }
+.scard-art { display: grid; place-items: center; width: 52px; height: 60px; border-radius: 8px; background: var(--raised); color: var(--lime); }
+.scard-name { display: block; font: 700 17px/1.4 var(--display); }
+.scard-desc { display: block; font-size: 13px; line-height: 1.5; color: var(--muted); }
+.scard-side { display: grid; justify-items: end; gap: 4px; font-size: 12px; font-weight: 600; min-width: 56px; }
+.pips { display: flex; gap: 4px; }
+.pip { width: 12px; height: 12px; border-radius: 50%; background: var(--lime); }
+.scard.is-on { box-shadow: var(--glow); background: #17330f; }
+.scard.is-on .scard-art { background: var(--lime); color: var(--on-lime); }
+.scard.is-on .scard-side { color: var(--lime); }
+.scard:disabled { cursor: not-allowed; background: transparent; box-shadow: inset 0 0 0 1px var(--line); }
+.scard:disabled .scard-name, .scard:disabled .scard-art { color: var(--muted); }
+.scard:disabled .pip { background: var(--control); }
+
+/* หลอดคะแนนบาร์โค้ด */
+.score-top { display: flex; justify-content: space-between; align-items: baseline; }
+.score-num { font: 700 40px/1.1 var(--display); color: var(--lime); font-variant-numeric: tabular-nums; }
+.score-num small { font-size: 16px; color: var(--muted); }
+.barcode { position: relative; display: flex; gap: 2px; height: 44px; margin-top: 8px; }
+.barcode i { flex: var(--w) 0 0; background: #234733; transition: background-color .2s; transition-delay: calc(var(--n) * 12ms); }
+.barcode i.on { background: var(--lime); }
+.score-goal { position: relative; height: 26px; font-size: 13px; color: var(--muted); }
+.score-goal span { position: absolute; right: 20%; padding-right: 8px; border-right: 2px solid var(--text); padding-top: 4px; line-height: 1.5; }
+
+/* นาฬิกาและกระเป๋าเงิน */
+.timer { display: inline-flex; align-items: center; gap: 6px; font: 700 20px/1 var(--display); font-variant-numeric: tabular-nums; }
+.timer b { background: var(--text); color: var(--on-lime); border-radius: 5px; padding: 5px 6px; }
+.timer.is-low { color: #ff9aa4; }
+.timer.is-low b { background: var(--danger); color: var(--on-lime); }
+.timer-note { font: 600 13px/1 var(--body); }
+.wallet { display: inline-flex; align-items: center; gap: 6px; font: 700 18px/1 var(--display); font-variant-numeric: tabular-nums; }
+
+/* ป๊อปอัป */
+.popup { background: var(--card); color: var(--text); border-radius: 18px; box-shadow: inset 0 0 0 1px var(--control); padding: 18px; display: grid; gap: 14px; }
+.popup-from { display: flex; align-items: center; gap: 10px; font-size: 13px; line-height: 1.45; color: var(--muted); }
+.popup-from strong { display: block; color: var(--text); font-size: 15px; }
+.popup-ava { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 10px; background: var(--raised); color: var(--text); flex: none; }
+.bubble { background: var(--raised); border-radius: 4px 14px 14px 14px; padding: 12px 14px; }
+.fake-link { color: #9fd0ff; text-decoration: underline; overflow-wrap: anywhere; }
+.popup h3 { font-size: 22px; }
+.popup-actions { display: grid; gap: 8px; }
+.popup.is-danger { background: var(--danger-card); box-shadow: inset 0 0 0 2px var(--danger); }
+.popup.is-safe { box-shadow: var(--glow); }
+.verdict { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 15px; }
+.is-danger .verdict { color: #ff9aa4; } .is-safe .verdict { color: var(--lime); }
+.quiz-time { height: 8px; border-radius: 4px; background: #234733; overflow: hidden; }
+.quiz-time span { display: block; height: 100%; width: 70%; background: var(--text); }
+
+/* glitch ใช้เฉพาะตอนโดนหลอก */
+.glitch { position: relative; isolation: isolate; }
+.glitch::before, .glitch::after { content: attr(data-text); position: absolute; inset: 0; pointer-events: none; }
+.glitch::before { color: var(--danger); transform: translate(-2px, 0); clip-path: inset(0 0 58% 0); z-index: -1; }
+.glitch::after { color: var(--lime); transform: translate(2px, 0); clip-path: inset(62% 0 0 0); z-index: -1; }
+.glitch.is-live { animation: jolt .5s steps(4) 1; }
+.glitch.is-live::before { animation: slice .5s steps(3) 1; }
+.glitch.is-live::after { animation: slice .5s steps(4) reverse 1; }
+@keyframes jolt { 20% { transform: translateX(-7px) skewX(-6deg); } 45% { transform: translateX(6px); } 70% { transform: translateX(-3px) skewX(4deg); } }
+@keyframes slice { 25% { clip-path: inset(10% 0 70% 0); transform: translate(-12px, 0); } 60% { clip-path: inset(48% 0 20% 0); transform: translate(10px, 0); } }
+
+dialog.sheet { border: 0; padding: 0; background: none; width: min(100% - 24px, 406px); max-width: none; margin: auto auto 12px; }
+dialog.sheet::backdrop { background: rgb(0 10 4 / .78); }
+dialog.sheet[open] { animation: rise .22s ease-out; }
+@keyframes rise { from { transform: translateY(30px); opacity: 0; } }
+
+.pcard-extra-line { margin-top: 10px; }
+
+/* ผลตรวจที่ยังบอกอะไรไม่ได้ */
+.find-neutral { background: var(--raised); color: var(--text); }
+.pcard.is-left .pcard-main img { opacity: .35; }
+.is-left .pcard-status { color: var(--muted); }
+
+.mute { display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 10px; background: transparent; }
+
+/* แอนิเมชัน */
+.fx-layer { position: fixed; inset: 0; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; background: none; pointer-events: none; overflow: hidden; }
+.fx-layer i { position: absolute; }
+.fx-layer b { position: absolute; inset: 0; background: var(--danger); }
+.stamp { position: absolute; right: 14px; top: 26px; padding: 2px 12px; border: 3px solid var(--lime); border-radius: 8px; color: var(--lime); background: var(--card); font: 700 22px/1.4 var(--display); transform: rotate(-10deg); animation: stamp .38s cubic-bezier(.3, 1.5, .6, 1); }
+@keyframes stamp { from { transform: rotate(14deg) scale(3); opacity: 0; } 60% { opacity: 1; } }
+.find { animation: pop .28s cubic-bezier(.3, 1.6, .6, 1); }
+@keyframes pop { from { transform: scale(.4); opacity: 0; } }
+.pcard.is-gone { animation: glitch-out .5s steps(5); }
+@keyframes glitch-out { 20% { transform: translateX(-8px) skewX(-5deg); } 50% { transform: translateX(9px) skewX(4deg); opacity: .5; } 80% { transform: translateX(-4px); } }
+.pcard-extra { animation: unfold .2s ease-out; }
+@keyframes unfold { from { opacity: 0; transform: translateY(-8px); } }
+.timer.is-low { animation: beat 1s ease-in-out infinite; }
+@keyframes beat { 50% { transform: scale(1.07); } }
+
+/* หน้าร้านลวง */
+.fshop-badge { display: inline-flex; align-items: center; gap: 3px; margin-left: 6px; padding: 0 6px; border-radius: 5px; background: var(--text); color: var(--on-lime); font-weight: 600; font-size: 12px; animation: pop .28s cubic-bezier(.3, 1.6, .6, 1); }
+.fshop-pop { display: inline-flex; animation: pop .28s cubic-bezier(.3, 1.6, .6, 1); }
+b.fshop-pop { color: var(--text); font-weight: 600; }
+.fshop-rush, .fshop-chat { display: flex; align-items: center; gap: 6px; margin-top: 8px; padding: 5px 10px; border-radius: 8px; font-size: 13px; font-weight: 600; animation: unfold .2s ease-out; }
+.fshop-rush { background: var(--danger); color: var(--on-lime); }
+.fshop-chat { background: var(--raised); }
+.points { display: flex; justify-content: space-between; align-items: center; font: 700 18px var(--display); }
+.pip.is-spent { background: transparent; box-shadow: inset 0 0 0 1.5px var(--control); }
+
+/* สลับภาษา */
+.langs { display: inline-flex; gap: 2px; }
+.langs button { min-height: 44px; padding: 4px 11px; border: 0; border-radius: 10px; background: transparent; color: var(--muted); font-weight: 600; font-size: 15px; }
+.langs button[aria-pressed='true'] { color: var(--lime); box-shadow: inset 0 0 0 2px var(--lime); }
+
+.spots { padding: 16px; border-radius: 14px; background: var(--card); }
+.spots h2 { font-size: 19px; margin-bottom: 10px; }
+.spots ul { display: grid; gap: 12px; }
+.spots li { display: flex; gap: 12px; font-size: 14px; line-height: 1.5; } .spots .icon { color: var(--lime); }
+.spots strong { font-size: 15px; } .spots p { color: var(--muted); }
+
+/* การ์ดผลลัพธ์ */
+.rpanel { position: relative; overflow: hidden; padding: 20px; border-radius: 18px; background: var(--lime); color: var(--on-lime); font-weight: 600; line-height: 1.5; animation: panel-in .5s cubic-bezier(.3, 1.4, .5, 1); }
+@keyframes panel-in { from { transform: rotate(-4deg) scale(.85); opacity: 0; } }
+.rpanel h1 { font-size: 38px; line-height: 1.25; padding-right: 60px; }
+.rpanel-icon { position: absolute; right: 16px; top: 16px; }
+.rpanel-traps { font: 700 20px/1.4 var(--display); margin: 4px 0 8px; }
+.rpanel-score { margin-top: 14px; padding-top: 12px; border-top: 2px dashed var(--on-lime); font: 700 20px/1.3 var(--display); }
+
+/* คูปอง */
+.coupon { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 64px; border-radius: 14px; background: var(--text); color: var(--on-lime); -webkit-mask: radial-gradient(circle 9px at calc(100% - 64px) 0, #0000 98%, #000) top / 100% 51% no-repeat, radial-gradient(circle 9px at calc(100% - 64px) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat; mask: radial-gradient(circle 9px at calc(100% - 64px) 0, #0000 98%, #000) top / 100% 51% no-repeat, radial-gradient(circle 9px at calc(100% - 64px) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat; }
+.coupon-main { padding: 14px 12px 6px 16px; }
+.coupon h2 { display: flex; align-items: center; gap: 6px; font-size: 17px; }
+.coupon-off { font: 700 40px/1.25 var(--display); }
+.coupon-note { font-size: 13px; line-height: 1.45; }
+.coupon-up { display: inline-flex; align-items: center; gap: 4px; padding: 2px 10px 2px 6px; border-radius: 6px; background: var(--on-lime); color: var(--lime); font: 700 15px/1.5 var(--display); animation: stamp-in .45s .35s cubic-bezier(.3, 1.5, .6, 1) backwards; }
+@keyframes stamp-in { from { transform: scale(2.6) rotate(-8deg); opacity: 0; } }
+.coupon-stub { grid-row: span 2; grid-column: 2; grid-row: 1 / 3; display: flex; flex-direction: column; justify-content: center; gap: 3px; padding: 0 14px; border-left: 2px dashed #7d9184; }
+.coupon-stub i { background: var(--on-lime); }
+.coupon-demo { grid-column: 1; padding: 0 12px 12px 16px; font-size: 12px; line-height: 1.45; }
+.coupon.is-up { background: linear-gradient(var(--lime), var(--lime)) left / calc(100% - 64px) 100% no-repeat, var(--text); }
+
+.share { display: grid; gap: 8px; }
+.share-note { text-align: center; font-size: 14px; font-weight: 600; color: var(--lime); }
+.share-manual { padding: 12px; border-radius: 10px; background: var(--raised); font-size: 14px; overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; }

@@ -1,0 +1,36 @@
+:root {
+  --bg: #001408;
+  --card: #0b2416;
+  --raised: #14351f;
+  --line: #2a5a3c;
+  --control: #5f8f70;
+  --text: #f2fff0;
+  --muted: #a3c2ac;
+  --lime: #ccff00;
+  --danger: #ff4d5e;
+  --danger-card: #2a1013;
+  --on-lime: #001408;
+
+  --display: 'Chakra Petch', 'IBM Plex Sans Thai Looped', sans-serif;
+  --body: 'IBM Plex Sans Thai Looped', sans-serif;
+  --r: 12px;
+  --glow: 0 0 0 1px var(--lime), 0 0 18px rgb(204 255 0 / 0.28);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { color-scheme: dark; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; color: var(--text); font: 400 16px/1.6 var(--body);
+  background: var(--bg) linear-gradient(rgb(204 255 0 / 0.045) 1px, transparent 1px) 0 0 / 32px 32px;
+  background-image: linear-gradient(rgb(204 255 0 / 0.045) 1px, transparent 1px), linear-gradient(90deg, rgb(204 255 0 / 0.045) 1px, transparent 1px);
+}
+h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.35; text-wrap: balance; }
+button { font: inherit; color: inherit; cursor: pointer; touch-action: manipulation; }
+img { display: block; }
+:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+html[lang='ja'] { --display: 'Chakra Petch', 'M PLUS 1p', sans-serif; --body: 'IBM Plex Sans Thai Looped', 'M PLUS 1p', sans-serif; word-break: auto-phrase; line-break: strict; }

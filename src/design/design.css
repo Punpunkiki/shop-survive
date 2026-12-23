@@ -1,0 +1,52 @@
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+.page { max-width: 1140px; margin: 0 auto; padding: 0 16px 80px; }
+.top { padding: 36px 0 24px; display: grid; gap: 10px; }
+.top-logo { height: 92px; max-width: 100%; justify-self: start; margin-bottom: 8px; }
+.top h1 { font-size: 26px; }
+.top p, .sec-note { color: var(--muted); max-width: 60ch; }
+.nav { position: sticky; top: 0; z-index: 5; display: flex; gap: 4px; overflow-x: auto; margin: 0 -16px; padding: 6px 12px; background: var(--bg); border-bottom: 1px solid var(--line); scrollbar-width: none; }
+.nav a { flex: none; padding: 10px; color: var(--text); text-decoration: none; font-size: 14px; font-weight: 600; border-radius: 8px; }
+.nav a:hover { color: var(--lime); }
+.sec { padding-top: 52px; }
+.sec h2 { font-size: 24px; }
+.sec-note { margin-top: 2px; }
+.grid { display: grid; gap: 24px 20px; margin-top: 18px; align-items: start; }
+.stack { display: grid; gap: 20px; }
+.narrow { max-width: 430px; margin-top: 18px; display: grid; gap: 14px; }
+.spec { min-width: 0; }
+.spec-label { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+.spec-label b { color: var(--text); font-family: var(--display); }
+.logo-pick { display: grid; gap: 12px; padding: 14px; border: 0; border-radius: 16px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); text-align: left; min-width: 0; }
+.logo-pick.is-on { box-shadow: var(--glow); }
+.logo-pick .spec-label { margin: 0; font-size: 15px; }
+.logo-stage { display: grid; place-items: center; height: 150px; background: var(--bg); border-radius: 10px; padding: 16px; }
+.logo-stage img { max-width: 100%; max-height: 100px; }
+.logo-sizes { display: flex; align-items: center; gap: 16px; }
+.m64 { width: 64px; height: 64px; } .m32 { width: 32px; height: 32px; } .mini { height: 30px; }
+.picked { margin-left: auto; display: inline-flex; align-items: center; gap: 4px; color: var(--lime); font-weight: 600; font-size: 13px; }
+.logo-idea { color: var(--muted); font-size: 14px; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px 12px; margin-top: 18px; }
+.swatches li { display: grid; line-height: 1.45; }
+.chip { height: 64px; border-radius: 10px; box-shadow: inset 0 0 0 1px var(--control); margin-bottom: 6px; }
+.swatches code { font: 600 14px var(--display); } .swatches small { color: var(--muted); font-size: 13px; }
+.pairs { display: grid; gap: 8px; margin-top: 20px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.pairs li { padding: 12px 14px; border-radius: 10px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12px; font-size: 14px; }
+.t-display { font: 700 34px/1.35 var(--display); } .t-num { font: 700 28px/1.3 var(--display); color: var(--lime); } .t-small { font-size: 13px; color: var(--muted); margin-top: 8px; }
+.icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(86px, 1fr)); gap: 20px 8px; margin-top: 18px; }
+.icons li { display: grid; justify-items: center; gap: 6px; font-size: 13px; color: var(--muted); text-align: center; } .icons .icon { color: var(--text); }
+.seg { display: flex; gap: 8px; margin-top: 14px; }
+.seg button, .try { min-height: 44px; padding: 6px 14px; border: 0; border-radius: 10px; background: transparent; box-shadow: inset 0 0 0 1.5px var(--control); font-size: 14px; font-weight: 600; }
+.seg button[aria-pressed='true'] { box-shadow: inset 0 0 0 2px var(--lime); color: var(--lime); }
+.sounds { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 10px; margin-top: 18px; }
+.try { margin-top: 10px; }
+.phone { width: min(390px, 100%); min-height: 844px; margin: 18px auto 0; border-radius: 28px; background: var(--bg); box-shadow: 0 0 0 1.5px var(--control); overflow: hidden; }
+.phone-head { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px 10px; }
+.phone-logo { width: 38px; height: 38px; }
+.phone-tabs { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--line); }
+.phone-tab { display: flex; align-items: center; justify-content: center; gap: 4px; min-height: 46px; font-weight: 600; font-size: 15px; color: var(--muted); }
+.phone-tab.is-now { color: var(--lime); box-shadow: inset 0 -3px 0 var(--lime); }
+.phone-list { display: grid; gap: 12px; padding: 16px 12px 20px; } .phone-list h3 { font-size: 22px; }
+@media (min-width: 760px) {
+  .grid { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+  .grid.two { grid-template-columns: 1fr 1fr; gap: 40px; }
+}

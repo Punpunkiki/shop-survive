@@ -1,0 +1,141 @@
+{
+  "_help": "เปลี่ยนไฟล์ได้ที่นี่จุดเดียว ใส่ชื่อไฟล์ใน public/assets | tint:true = ไอคอนสีเดียวที่ให้เกมลงสีเอง, false = ใช้สีจากไฟล์",
+  "activeLogo": "a",
+  "logos": {
+    "a": {
+      "full": "logo/a-full.svg",
+      "mark": "logo/a-mark.svg",
+      "fullByLang": {
+        "en": "logo/a-full-en.svg",
+        "ja": "logo/a-full-ja.svg"
+      }
+    },
+    "b": {
+      "full": "logo/b-full.svg",
+      "mark": "logo/b-mark.svg"
+    },
+    "c": {
+      "full": "logo/c-full.svg",
+      "mark": "logo/c-mark.svg"
+    }
+  },
+  "icons": {
+    "store": {
+      "src": "icons/store.svg",
+      "tint": true
+    },
+    "review": {
+      "src": "icons/review.svg",
+      "tint": true
+    },
+    "chat": {
+      "src": "icons/chat.svg",
+      "tint": true
+    },
+    "link": {
+      "src": "icons/link.svg",
+      "tint": true
+    },
+    "wallet": {
+      "src": "icons/wallet.svg",
+      "tint": true
+    },
+    "clock": {
+      "src": "icons/clock.svg",
+      "tint": true
+    },
+    "check": {
+      "src": "icons/check.svg",
+      "tint": true
+    },
+    "cross": {
+      "src": "icons/cross.svg",
+      "tint": true
+    },
+    "warn": {
+      "src": "icons/warn.svg",
+      "tint": true
+    },
+    "shield": {
+      "src": "icons/shield.svg",
+      "tint": true
+    },
+    "parcel": {
+      "src": "icons/parcel.svg",
+      "tint": true
+    },
+    "otp": {
+      "src": "icons/otp.svg",
+      "tint": true
+    },
+    "qr": {
+      "src": "icons/qr.svg",
+      "tint": true
+    },
+    "transfer": {
+      "src": "icons/transfer.svg",
+      "tint": true
+    },
+    "pricedrop": {
+      "src": "icons/pricedrop.svg",
+      "tint": true
+    },
+    "reviewfarm": {
+      "src": "icons/reviewfarm.svg",
+      "tint": true
+    },
+    "badge": {
+      "src": "icons/badge.svg",
+      "tint": true
+    },
+    "countdown": {
+      "src": "icons/countdown.svg",
+      "tint": true
+    },
+    "share": {
+      "src": "icons/share.svg",
+      "tint": true
+    },
+    "coupon": {
+      "src": "icons/coupon.svg",
+      "tint": true
+    },
+    "cart": {
+      "src": "icons/cart.svg",
+      "tint": true
+    },
+    "sword": {
+      "src": "icons/sword.svg",
+      "tint": true
+    },
+    "soundon": {
+      "src": "icons/soundon.svg",
+      "tint": true
+    },
+    "soundoff": {
+      "src": "icons/soundoff.svg",
+      "tint": true
+    }
+  },
+  "products": {
+    "headphones": "products/headphones.svg",
+    "sunscreen": "products/sunscreen.svg",
+    "case": "products/case.svg"
+  },
+  "customers": {
+    "rush": "customers/rush.svg",
+    "bargain": "customers/bargain.svg",
+    "reviews": "customers/reviews.svg"
+  },
+  "_helpSounds": "null = เสียงที่เกมสร้างเอง ใส่ชื่อไฟล์ เช่น sounds/scam.mp3 เพื่อใช้เสียงของคุณ",
+  "sounds": {
+    "tap": null,
+    "scan": null,
+    "buy": null,
+    "message": null,
+    "tick": null,
+    "scam": null,
+    "safe": null,
+    "finish": null
+  }
+}
